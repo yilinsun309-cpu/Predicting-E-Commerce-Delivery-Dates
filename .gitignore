@@ -1,0 +1,29 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook and editor temporary files
+.ipynb_checkpoints/
+*.swp
+*.swo
+~$*
+.DS_Store
+Thumbs.db
+
+# Local scratch files and logs
+/tmp/
+*.log
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+credentials.json
+*.pem
+*.key
