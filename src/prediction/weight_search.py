@@ -27,10 +27,10 @@ def candidates(models):
 
 
 def search(reference):
-    lock = json.loads((reference / "selection_lock.json").read_text())
+    lock = json.loads((reference / "ensemble_weight_selection_record.json").read_text())
     archive = Path(__file__).resolve().parents[2] / "data/validation_archive"
     frame = read_parquet(archive / "validation_candidates.parquet")
-    published = read_parquet(reference / "validation_predictions.parquet")
+    published = read_parquet(reference / "ensemble_validation_predictions.parquet")
     ensure(frame.order_id.is_unique and frame.order_id.equals(published.order_id)
            and frame.actual_days.equals(published.actual_days), "Validation archive differs from the published cohort")
     models = lock["single_models"]
@@ -55,7 +55,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    reference = Path(__file__).resolve().parents[2] / "results/experiments/prediction"
+    reference = Path(__file__).resolve().parents[2] / "results/06_script_archive/prediction"
     result = search(reference)
     if args.output:
         write_json(args.output, result)

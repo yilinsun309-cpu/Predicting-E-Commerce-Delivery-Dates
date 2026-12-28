@@ -29,8 +29,8 @@ def check_split(frame, audit, name):
 def evaluate(source, raw_data, output):
     if output.exists():
         raise FileExistsError(f"Choose a new results directory. Already exists: {output}")
-    reference = Path(__file__).resolve().parents[2] / "results/experiments"
-    audit = json.loads((reference / "preprocessing/split_audit.json").read_text(encoding="utf-8"))
+    reference = Path(__file__).resolve().parents[2] / "results/06_script_archive"
+    audit = json.loads((reference / "preprocessing/order_split_audit.json").read_text(encoding="utf-8"))
     settings = json.loads(Path(__file__).with_name("model_config.json").read_text(encoding="utf-8"))
     lightgbm_config, forest_config, mlp_config = (settings[name] for name in ("lightgbm", "random_forest", "mlp"))
     weights = settings["weights_percent"]
@@ -88,8 +88,8 @@ def evaluate(source, raw_data, output):
         predictions[split]["ensemble_80_8_12_days"] = blend(raw, weights)
 
     published = reference / "prediction"
-    result = evaluate_predictions(predictions, published / "test_reference.parquet",
-                                  reference / "clustering/selection_lock.json")
+    result = evaluate_predictions(predictions, published / "backtest_baseline_reference.parquet",
+                                  reference / "clustering/selected_segment_tree_configurations.json")
     output.mkdir(parents=True, exist_ok=False)
     for split, frame in predictions.items():
         frame.to_parquet(output / f"{split}_predictions.parquet", index=False)

@@ -32,7 +32,7 @@ def execute(args):
     else:
         from src.prediction.weight_search import search
         import json
-        print(json.dumps(search(PROJECT / "results/experiments/prediction"), indent=2))
+        print(json.dumps(search(PROJECT / "results/06_script_archive/prediction"), indent=2))
 
 
 def main():

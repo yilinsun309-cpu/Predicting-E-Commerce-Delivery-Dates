@@ -59,12 +59,15 @@ def evaluate_predictions(predictions, test_reference, baseline_lock):
 
 
 def verify_archive():
-    reference = Path(__file__).resolve().parents[2] / "results/experiments"
+    reference = Path(__file__).resolve().parents[2] / "results/06_script_archive"
     records = reference / "prediction"
-    tables = {name: read_parquet(records / f"{name}_predictions.parquet") for name in ("validation", "test")}
-    result = evaluate_predictions(tables, records / "test_reference.parquet",
-                                  reference / "clustering/selection_lock.json")
-    saved = json.loads((records / "results.json").read_text(encoding="utf-8"))
+    tables = {
+        "validation": read_parquet(records / "ensemble_validation_predictions.parquet"),
+        "test": read_parquet(records / "ensemble_backtest_predictions.parquet"),
+    }
+    result = evaluate_predictions(tables, records / "backtest_baseline_reference.parquet",
+                                  reference / "clustering/selected_segment_tree_configurations.json")
+    saved = json.loads((records / "ensemble_evaluation_metrics.json").read_text(encoding="utf-8"))
     ensure(result == saved, "Recomputed metrics differ from the saved results")
     print("Verified validation, backtest, logistics profiles and paired order counts")
 

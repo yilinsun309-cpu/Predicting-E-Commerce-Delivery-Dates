@@ -8,14 +8,15 @@ This is the anonymized public edition of a team data mining project.
 
 - [Read the final report](reports/Final_Report.pdf).
 - [Open the complete executed analysis](notebooks/Final_Submission.ipynb).
-- [Inspect the archived evaluation metrics](results/test_metrics.csv) and [figures](results/figures/).
+- [Inspect the archived evaluation metrics](results/01_model_performance/historical_backtest_metrics.csv) and [figures](results/02_figures/).
+- [中文结果索引](results/README.md)
 - [Follow the work log](WORK_LOG.md).
 
 ## Findings
 
 On the recorded historical backtest of 14,431 delivered orders, mean absolute error was **11.33 days** for Olist's recorded estimate and **3.57 days** for the selected three-model ensemble. Cluster-specific trees scored **3.97 days**, compared with **3.72 days** for the selected global tree. These are archived study results; the notebook and report describe the temporal splits, validation choices, and limitations. The backtest had been examined during development and is not an independent prospective evaluation.
 
-![Historical backtest comparison](results/figures/backtest_mae.png)
+![Historical backtest comparison](results/02_figures/historical_backtest_mae.png)
 
 ## Repository layout
 
@@ -32,7 +33,7 @@ The notebook is the complete report workflow, including association analysis and
 
 ## Reproduce the notebook
 
-The submitted notebook records Python 3.13.5 and the dependency versions in [requirements.txt](requirements.txt) and [run_environment.json](results/run_environment.json). From the project root, in PowerShell:
+The submitted notebook records Python 3.13.5 and the dependency versions in [requirements.txt](requirements.txt) and [run_environment.json](results/05_reproducibility/notebook_run_environment.json). From the project root, in PowerShell:
 
 ```powershell
 python -m venv .venv
@@ -43,7 +44,7 @@ python -m venv .venv
 
 Open `notebooks/Final_Submission.ipynb`, select the environment's kernel, and choose **Restart Kernel and Run All Cells**. It finds `data/raw/`, rebuilds features, fits the retained model recipes, and writes results to `results/`. It also replays the wider candidate selection from archived validation predictions. A full run includes expensive model grids and a full-training silhouette calculation.
 
-Saved notebook outputs and report results come from the original submission. Repository preparation checked relocated paths, imports, preprocessing, and archived scores; it did not rerun all model training. The local checking environment and exact checks are recorded in [repository_checks.json](results/repository_checks.json).
+Saved notebook outputs and report results come from the original submission. Repository preparation checked relocated paths, imports, preprocessing, and archived scores; it did not rerun all model training. The local checking environment and exact checks are recorded in [repository_checks.json](results/05_reproducibility/repository_organization_checks.json).
 
 ## Run the component scripts
 
