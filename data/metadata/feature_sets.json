@@ -1,0 +1,53 @@
+{
+  "version": "olist-a-v3.0",
+  "numeric": [
+    "item_count",
+    "seller_count",
+    "category_count",
+    "item_value",
+    "freight_total",
+    "freight_to_item_ratio",
+    "payment_value",
+    "payment_count",
+    "payment_installments_max",
+    "product_weight_g",
+    "product_volume_cm3",
+    "product_photos_mean",
+    "product_description_length_mean",
+    "product_measurement_missing",
+    "cross_state_any",
+    "purchase_month",
+    "purchase_weekday",
+    "purchase_hour"
+  ],
+  "categorical": [
+    "primary_category",
+    "customer_state",
+    "seller_state",
+    "payment_type"
+  ],
+  "predictors": [
+    "item_count",
+    "seller_count",
+    "category_count",
+    "item_value",
+    "freight_total",
+    "freight_to_item_ratio",
+    "payment_value",
+    "payment_count",
+    "payment_installments_max",
+    "product_weight_g",
+    "product_volume_cm3",
+    "product_photos_mean",
+    "product_description_length_mean",
+    "product_measurement_missing",
+    "cross_state_any",
+    "purchase_month",
+    "purchase_weekday",
+    "purchase_hour",
+    "primary_category",
+    "customer_state",
+    "seller_state",
+    "payment_type"
+  ]
+}
