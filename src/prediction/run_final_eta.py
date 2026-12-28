@@ -30,7 +30,7 @@ def evaluate(source, raw_data, output):
     if output.exists():
         raise FileExistsError(f"Choose a new results directory. Already exists: {output}")
     reference = Path(__file__).resolve().parents[2] / "results/06_script_archive"
-    audit = json.loads((reference / "preprocessing/order_split_audit.json").read_text(encoding="utf-8"))
+    audit = json.loads((reference.parent / "05_reproducibility/split_audit.json").read_text(encoding="utf-8"))
     settings = json.loads(Path(__file__).with_name("model_config.json").read_text(encoding="utf-8"))
     lightgbm_config, forest_config, mlp_config = (settings[name] for name in ("lightgbm", "random_forest", "mlp"))
     weights = settings["weights_percent"]

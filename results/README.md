@@ -2,7 +2,7 @@
 
 先看[各模型测试评分总表](01_model_performance/historical_backtest_metrics.csv)和[模型误差对比图](02_figures/historical_backtest_mae.png)。MAE 是平均绝对误差，单位是天，越小越好。
 
-CSV 是表格，Parquet 是逐单明细，JSON 保存配置或核对记录。PNG 可以直接看，同名 SVG 适合放大。
+CSV 是表格，Parquet 是逐单明细，JSON 保存配置或核对记录。图表统一保留 PNG。
 
 ## 01_model_performance｜最终指标和预测
 
@@ -14,13 +14,12 @@ CSV 是表格，Parquet 是逐单明细，JSON 保存配置或核对记录。PNG
 
 ## 02_figures｜报告图和补充图
 
-- [historical_backtest_mae.png](02_figures/historical_backtest_mae.png)（[SVG](02_figures/historical_backtest_mae.svg)）：各模型历史测试平均绝对误差。
-- [mae_by_logistics_profile.png](02_figures/mae_by_logistics_profile.png)（[SVG](02_figures/mae_by_logistics_profile.svg)）：各物流分群的平均绝对误差。
-- [large_early_and_late_errors.png](02_figures/large_early_and_late_errors.png)（[SVG](02_figures/large_early_and_late_errors.svg)）：大幅早报或晚报的误差。
-- [logistics_cluster_geometry.png](02_figures/logistics_cluster_geometry.png)（[SVG](02_figures/logistics_cluster_geometry.svg)）：训练订单的物流分群分布。
-- [selected_global_decision_tree.png](02_figures/selected_global_decision_tree.png)（[SVG](02_figures/selected_global_decision_tree.svg)）：入选的全局决策树。
-- [study_workflow.png](02_figures/study_workflow.png)（[SVG](02_figures/study_workflow.svg)）：研究流程与数据划分。
-- [supplementary/logistics_clusters_3d.png](02_figures/supplementary/logistics_clusters_3d.png)：三维物流分群补充图。
+- [historical_backtest_mae.png](02_figures/historical_backtest_mae.png)：各模型历史测试平均绝对误差。
+- [mae_by_logistics_profile.png](02_figures/mae_by_logistics_profile.png)：各物流分群的平均绝对误差。
+- [large_early_and_late_errors.png](02_figures/large_early_and_late_errors.png)：大幅早报或晚报的误差。
+- [logistics_cluster_geometry.png](02_figures/logistics_cluster_geometry.png)：训练订单的物流分群分布。
+- [selected_global_decision_tree.png](02_figures/selected_global_decision_tree.png)：入选的全局决策树。
+- [study_workflow.png](02_figures/study_workflow.png)：研究流程与数据划分。
 
 ## 03_model_selection｜模型和参数怎么选
 
@@ -59,7 +58,6 @@ CSV 是表格，Parquet 是逐单明细，JSON 保存配置或核对记录。PNG
 
 ## 06_script_archive｜各实验脚本的归档输出
 
-- [preprocessing/order_split_audit.json](06_script_archive/preprocessing/order_split_audit.json)：预处理脚本样本划分检查。
 - [classification/classifier_and_profile_metrics.json](06_script_archive/classification/classifier_and_profile_metrics.json)：分类和分群组合实验评分。
 - [classification/selected_classifier_configurations.json](06_script_archive/classification/selected_classifier_configurations.json)：分类实验固定参数。
 - [clustering/segment_tree_metrics.json](06_script_archive/clustering/segment_tree_metrics.json)：分群决策树评分。
@@ -71,7 +69,6 @@ CSV 是表格，Parquet 是逐单明细，JSON 保存配置或核对记录。PNG
 - [prediction/ensemble_validation_predictions.parquet](06_script_archive/prediction/ensemble_validation_predictions.parquet)：逐笔验证订单的集成预测。
 - [prediction/ensemble_backtest_predictions.parquet](06_script_archive/prediction/ensemble_backtest_predictions.parquet)：逐笔测试订单的集成预测。
 - [prediction/backtest_baseline_reference.parquet](06_script_archive/prediction/backtest_baseline_reference.parquet)：复核模型时使用的基准预测。
-- [prediction/ensemble_metrics_by_logistics_profile.csv](06_script_archive/prediction/ensemble_metrics_by_logistics_profile.csv)：按物流分群的集成模型评分。
 - [prediction/ensemble_vs_best_single_model.json](06_script_archive/prediction/ensemble_vs_best_single_model.json)：集成模型和历史最佳单模型逐单对比。
 - [prediction/ensemble_reproduction_checks.json](06_script_archive/prediction/ensemble_reproduction_checks.json)：脚本的复现核对。
 
