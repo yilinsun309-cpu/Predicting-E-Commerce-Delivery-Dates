@@ -1,0 +1,2102 @@
+{
+  "global": {
+    "Full-input tree": {
+      "features": "all",
+      "max_depth": 12,
+      "min_samples_leaf": 100,
+      "validation_mae": 4.083025830258302,
+      "train_n": 64163,
+      "validation_n": 12466
+    },
+    "Global tree with cluster flag": {
+      "features": "all_plus_cluster",
+      "max_depth": 12,
+      "min_samples_leaf": 100,
+      "validation_mae": 4.083025830258302,
+      "train_n": 64163,
+      "validation_n": 12466
+    },
+    "Global tree (selected)": {
+      "features": "without_recent_seller_history",
+      "max_depth": 12,
+      "min_samples_leaf": 100,
+      "validation_mae": 3.998395636130274,
+      "train_n": 64163,
+      "validation_n": 12466
+    }
+  },
+  "local": {
+    "Local trees (full inputs)": {
+      "0": {
+        "features": "all",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.7531209241662005,
+        "train_n": 27950,
+        "validation_n": 5367
+      },
+      "1": {
+        "features": "all",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 2.4050880626223092,
+        "train_n": 10274,
+        "validation_n": 2555
+      },
+      "2": {
+        "features": "all",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.597271126760563,
+        "train_n": 25939,
+        "validation_n": 4544
+      }
+    },
+    "Cluster-specific trees": {
+      "0": {
+        "features": "without_recent_seller_history",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.578349170858953,
+        "train_n": 27950,
+        "validation_n": 5367
+      },
+      "1": {
+        "features": "all",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 2.4050880626223092,
+        "train_n": 10274,
+        "validation_n": 2555
+      },
+      "2": {
+        "features": "without_recent_seller_history",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.469410211267606,
+        "train_n": 25939,
+        "validation_n": 4544
+      }
+    },
+    "Distance-band trees": {
+      "0": {
+        "features": "all",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 3.0012353304508954,
+        "train_n": 21147,
+        "validation_n": 4857
+      },
+      "1": {
+        "features": "without_recent_seller_history",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.26221142162819,
+        "train_n": 21870,
+        "validation_n": 4115
+      },
+      "2": {
+        "features": "without_recent_seller_history",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 5.345449341728678,
+        "train_n": 21146,
+        "validation_n": 3494
+      }
+    }
+  },
+  "excluded_features": {
+    "all": [],
+    "without_fine_geography": [
+      "cross_state_any",
+      "customer_state",
+      "seller_distance_max_km",
+      "seller_distance_mean_km",
+      "seller_distance_min_km",
+      "seller_state"
+    ],
+    "without_product_dimensions": [
+      "product_measurement_missing",
+      "product_volume_cm3",
+      "product_weight_g"
+    ],
+    "lean_logistics": [
+      "payment_count",
+      "payment_installments_max",
+      "payment_type",
+      "payment_value",
+      "product_description_length_mean",
+      "product_photos_mean"
+    ],
+    "without_recent_seller_history": [
+      "seller_recent_delivered_count",
+      "seller_recent_delivery_mean",
+      "seller_recent_handoff_mean"
+    ],
+    "all_plus_cluster": []
+  },
+  "validation_mae": {
+    "Full-input tree": 4.083025830258302,
+    "Global tree with cluster flag": 4.083025830258302,
+    "Global tree (selected)": 3.998395636130274,
+    "Local trees (full inputs)": 4.215064976736724,
+    "Cluster-specific trees": 4.09321354083106,
+    "Distance-band trees": 4.074522701748757
+  },
+  "trials": {
+    "Full-input tree": [
+      {
+        "features": "all",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.126744745708327,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.100112305470881,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.083025830258302,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.130354564415209,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.094015722765923,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.194609337397722,
+        "train_n": 64163,
+        "validation_n": 12466
+      }
+    ],
+    "Global tree with cluster flag": [
+      {
+        "features": "all_plus_cluster",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.126744745708327,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all_plus_cluster",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.100112305470881,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all_plus_cluster",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.083025830258302,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all_plus_cluster",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.130434782608695,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all_plus_cluster",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.094015722765923,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all_plus_cluster",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.194609337397722,
+        "train_n": 64163,
+        "validation_n": 12466
+      }
+    ],
+    "Global tree (selected)": [
+      {
+        "features": "all",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.126744745708327,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.100112305470881,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.083025830258302,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.130354564415209,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.094015722765923,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "all",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.194609337397722,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_fine_geography",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.77169902133804,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_fine_geography",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.697416974169742,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_fine_geography",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.692042355206161,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_fine_geography",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.736804107171507,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_fine_geography",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.690357773142948,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_fine_geography",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.812931172789988,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_product_dimensions",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.131718273704476,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_product_dimensions",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.088079576447939,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_product_dimensions",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.088320231028397,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_product_dimensions",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.111102197978502,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_product_dimensions",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.098347505214183,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_product_dimensions",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.19701588320231,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "lean_logistics",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.126584309321354,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "lean_logistics",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.102197978501525,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "lean_logistics",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.093293759024546,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "lean_logistics",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.152093694849992,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "lean_logistics",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.093534413605005,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "lean_logistics",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.205037702550938,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_recent_seller_history",
+        "max_depth": 8,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.109738488689235,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_recent_seller_history",
+        "max_depth": 12,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.046446334028557,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_recent_seller_history",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "validation_mae": 3.998395636130274,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_recent_seller_history",
+        "max_depth": 16,
+        "min_samples_leaf": 40,
+        "validation_mae": 4.059281244986363,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_recent_seller_history",
+        "max_depth": 16,
+        "min_samples_leaf": 100,
+        "validation_mae": 4.001764800256698,
+        "train_n": 64163,
+        "validation_n": 12466
+      },
+      {
+        "features": "without_recent_seller_history",
+        "max_depth": 20,
+        "min_samples_leaf": 25,
+        "validation_mae": 4.136772019894112,
+        "train_n": 64163,
+        "validation_n": 12466
+      }
+    ],
+    "Local trees (full inputs)": {
+      "0": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.759083286752376,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.815166759828582,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.7531209241662005,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.800633501024781,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.75591578162847,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.903856903297932,
+          "train_n": 27950,
+          "validation_n": 5367
+        }
+      ],
+      "1": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4050880626223092,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4136986301369863,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.459099804305284,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4172211350293544,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.459099804305284,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 2.52720156555773,
+          "train_n": 10274,
+          "validation_n": 2555
+        }
+      ],
+      "2": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.597271126760563,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.632042253521127,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.639964788732394,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.622359154929577,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.639964788732394,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.641505281690141,
+          "train_n": 25939,
+          "validation_n": 4544
+        }
+      ]
+    },
+    "Cluster-specific trees": {
+      "0": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.759083286752376,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.815166759828582,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.7531209241662005,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.800633501024781,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.75591578162847,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.903856903297932,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.288242966275386,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.28246692752003,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.173094838829886,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.27967207005776,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.173094838829886,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 5.356437488354761,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.73765604620831,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.7637413825228245,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.708589528600708,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.74771753307248,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.711384386062978,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.888578349170859,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.7547978386435625,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.820197503260667,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.7385876653624,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.850940935345631,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.743804732625303,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.86472889882616,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.614123346376002,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.6798956586547416,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.578721818520589,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.688652878703186,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.578349170858953,
+          "train_n": 27950,
+          "validation_n": 5367
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.734302217253587,
+          "train_n": 27950,
+          "validation_n": 5367
+        }
+      ],
+      "1": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4050880626223092,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4136986301369863,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.459099804305284,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4172211350293544,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.459099804305284,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 2.52720156555773,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4532289628180037,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4234833659491195,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.516634050880626,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4227005870841487,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.516634050880626,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 2.5338551859099803,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.460665362035225,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.465362035225049,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.445792563600783,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.465362035225049,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.445792563600783,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 2.548727984344423,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.436399217221135,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4790606653620353,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.460665362035225,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.483365949119374,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.460665362035225,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 2.572211350293542,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4508806262230918,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4688845401174166,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.490802348336595,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 2.4661448140900197,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 2.490802348336595,
+          "train_n": 10274,
+          "validation_n": 2555
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 2.523679060665362,
+          "train_n": 10274,
+          "validation_n": 2555
+        }
+      ],
+      "2": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.597271126760563,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.632042253521127,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.639964788732394,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.622359154929577,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.639964788732394,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.641505281690141,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.187279929577465,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.258802816901408,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.232394366197183,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.240977112676056,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.233494718309859,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 5.363336267605634,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.59330985915493,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.600352112676056,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.636223591549296,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.604753521126761,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.636223591549296,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.645246478873239,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.61993838028169,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.65625,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.650528169014085,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.642825704225352,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.650528169014085,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.693882042253521,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.513424295774648,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.469410211267606,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.507702464788732,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.483494718309859,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.506822183098592,
+          "train_n": 25939,
+          "validation_n": 4544
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.526848591549296,
+          "train_n": 25939,
+          "validation_n": 4544
+        }
+      ]
+    },
+    "Distance-band trees": {
+      "0": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0315009264978383,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0012353304508954,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.0084414247477866,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0119415276919907,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.009264978381717,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 3.063825406629607,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.2250360304714842,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.1970352069178505,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.234506897261684,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.195799876466955,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.234506897261684,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 3.290096767551987,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.03561869466749,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0084414247477866,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.0080296479308215,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0152357422277127,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.008853201564752,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 3.0407659048795552,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.032118591723286,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0220300597076384,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.020177064031295,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0185299567634343,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.0210006176652255,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 3.060531192093885,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0393246860201772,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0636195182211243,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.0457072266831378,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 3.0671196211653284,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 3.0457072266831378,
+          "train_n": 21147,
+          "validation_n": 4857
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 3.031706814906321,
+          "train_n": 21147,
+          "validation_n": 4857
+        }
+      ],
+      "1": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.438882138517618,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.399756986634265,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.392223572296476,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.396840826245444,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.392223572296476,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.456379100850547,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.529283110571082,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.562818955042528,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.531227217496962,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.580315917375455,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.531227217496962,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.646172539489672,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.443013365735116,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.422114216281895,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.413122721749696,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.430376670716889,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.413122721749696,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.459781287970839,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.427460510328068,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.442041312272175,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.3844471445929525,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.436452004860267,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.3844471445929525,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.500364520048603,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.26221142162819,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.290157958687728,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.277278250303767,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 4.28408262454435,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 4.277278250303767,
+          "train_n": 21870,
+          "validation_n": 4115
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 4.353341433778858,
+          "train_n": 21870,
+          "validation_n": 4115
+        }
+      ],
+      "2": [
+        {
+          "features": "all",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.5970234688036635,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.595306239267315,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "all",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.564109902690326,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.598740698340012,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "all",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.564109902690326,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "all",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 5.698340011448197,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.993703491700058,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 6.044647967945049,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.98712077847739,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 6.061534058385805,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.98712077847739,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_fine_geography",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 6.075271894676589,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.601888952489983,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.625071551230681,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.564682312535775,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.617916428162564,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.564682312535775,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_product_dimensions",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 5.778477389811105,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.57355466514024,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.602175157412708,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.54779622209502,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.608185460789926,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.54779622209502,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "lean_logistics",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 5.711219232970807,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 8,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.39152833428735,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.3488838008013735,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 12,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.386090440755581,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 40,
+          "validation_mae": 5.345449341728678,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 16,
+          "min_samples_leaf": 100,
+          "validation_mae": 5.386090440755581,
+          "train_n": 21146,
+          "validation_n": 3494
+        },
+        {
+          "features": "without_recent_seller_history",
+          "max_depth": 20,
+          "min_samples_leaf": 25,
+          "validation_mae": 5.490269032627361,
+          "train_n": 21146,
+          "validation_n": 3494
+        }
+      ]
+    }
+  },
+  "selected": "Global tree (selected)",
+  "cluster_k": 3,
+  "cluster_n_init": 15,
+  "full_silhouette": 0.38283346263513446
+}

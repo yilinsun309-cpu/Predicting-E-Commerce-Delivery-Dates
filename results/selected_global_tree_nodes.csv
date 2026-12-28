@@ -1,0 +1,8 @@
+node,parent,branch,depth,split_feature,threshold,training_orders,children_omitted
+0,,,0,seller_distance_min_km,160.8707046508789,64163,False
+1,0.0,≤,1,purchase_weekday,1.5,14505,False
+2,1.0,≤,2,purchase_weekday,0.5,4683,True
+71,1.0,>,2,purchase_weekday,2.5,9822,True
+222,0.0,>,1,purchase_weekday,2.5,49658,False
+223,222.0,≤,2,purchase_weekday,1.5,23465,True
+546,222.0,>,2,purchase_weekday,4.5,26193,True

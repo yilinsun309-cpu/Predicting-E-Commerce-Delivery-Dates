@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-28",
+  "scope": "Repository reorganization checks performed before preparing the anonymized edition.",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.7.0",
+    "pyarrow": "19.0.0",
+    "duckdb": "2.0.1",
+    "mlxtend": "0.23.4",
+    "nbformat": "5.10.4"
+  },
+  "checks": {
+    "imported_modules": [
+      "src.classification.run_eta_classification_profiles",
+      "src.clustering.run_eta_segment_trees",
+      "src.clustering.run_eta_soft_routing",
+      "src.evaluation.final_evaluation",
+      "src.prediction.run_final_eta",
+      "src.prediction.weight_search",
+      "src.preprocessing.prepare_orders",
+      "src.run_project",
+      "src.shared.parquet_io",
+      "src.shared.run_eta_distance",
+      "src.shared.run_eta_experiment",
+      "src.shared.run_eta_experts",
+      "src.shared.run_eta_pilot"
+    ],
+    "archived_ensemble_metrics_match": true,
+    "selected_archived_blend_scores_match": true,
+    "regenerated_rows_match_all_columns": {
+      "train": 64163,
+      "validation": 12466,
+      "test": 14431
+    },
+    "feature_metadata_and_split_audit_match": true,
+    "valid_notebook_code_cells": 21,
+    "notebook_setup_preprocessing_feature_cells_executed": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "notebook_smoke_split_audit_matches": true,
+    "unaltered_raw_csv_count": 9,
+    "no_member_named_paths": true,
+    "all_files_under_100_mib": true,
+    "obsolete_code_and_notebook_paths_absent": true,
+    "valid_local_markdown_links": 16
+  },
+  "limitations": [
+    "The full notebook model-fitting and exhaustive weight-search stages were not rerun.",
+    "The local check environment differs from the environment recorded in the submitted notebook; original environment records and dependency pins are retained."
+  ]
+}

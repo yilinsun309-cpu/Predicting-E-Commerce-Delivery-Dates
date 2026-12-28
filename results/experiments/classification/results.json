@@ -1,0 +1,249 @@
+{
+  "test_n": 14431,
+  "late_n": 619,
+  "test_error_3plus_n": 8238,
+  "methods": {
+    "olist_original": {
+      "n": 14431,
+      "mae": 11.327974499341694,
+      "bias": 10.806874090499619,
+      "too_early_pct": 4.289377035548473,
+      "exact_pct": 2.3283209756773613,
+      "within_1d_pct": 6.465248423532673,
+      "within_2d_pct": 10.650682558381263,
+      "mae_in_olist_late_orders": 6.074313408723748
+    },
+    "historical_median": {
+      "n": 14431,
+      "mae": 4.844293534751577,
+      "bias": 2.7061187720878666,
+      "too_early_pct": 18.84138313353198,
+      "exact_pct": 4.816021065761208,
+      "within_1d_pct": 14.919271013789759,
+      "within_2d_pct": 25.174970549511468,
+      "mae_in_olist_late_orders": 9.337641357027463
+    },
+    "route_median": {
+      "n": 14431,
+      "mae": 4.381401150301435,
+      "bias": 2.4117524773058,
+      "too_early_pct": 18.584990645138937,
+      "exact_pct": 6.402882683112743,
+      "within_1d_pct": 19.090846095211695,
+      "within_2d_pct": 31.806527614163954,
+      "mae_in_olist_late_orders": 9.155088852988692
+    },
+    "decision_tree": {
+      "n": 14431,
+      "mae": 3.916291317303028,
+      "bias": 1.9681241771187028,
+      "too_early_pct": 19.118564202065,
+      "exact_pct": 9.81220982606888,
+      "within_1d_pct": 27.12909708266925,
+      "within_2d_pct": 40.39914073868755,
+      "mae_in_olist_late_orders": 9.652665589660742
+    },
+    "random_forest": {
+      "n": 14431,
+      "mae": 3.9990298662601345,
+      "bias": 2.2986626013443283,
+      "too_early_pct": 16.73480701268103,
+      "exact_pct": 8.564895017670294,
+      "within_1d_pct": 24.14247106922597,
+      "within_2d_pct": 37.412514725244264,
+      "mae_in_olist_late_orders": 9.232633279483037
+    },
+    "categorical_nb": {
+      "n": 14431,
+      "mae": 4.97976578199709,
+      "bias": 2.865567181761486,
+      "too_early_pct": 23.054535375233872,
+      "exact_pct": 11.225833275587277,
+      "within_1d_pct": 27.115238029242605,
+      "within_2d_pct": 37.412514725244264,
+      "mae_in_olist_late_orders": 9.735056542810986
+    },
+    "lightgbm": {
+      "n": 14431,
+      "mae": 3.594969163606126,
+      "bias": 1.720393597117317,
+      "too_early_pct": 20.352019957036934,
+      "exact_pct": 8.58568359781027,
+      "within_1d_pct": 26.436144411336706,
+      "within_2d_pct": 42.9145589356247,
+      "mae_in_olist_late_orders": 9.579967689822293
+    },
+    "lightgbm_uniform_correction": {
+      "n": 14431,
+      "mae": 3.1737232347030697,
+      "bias": 0.7203935971173169,
+      "too_early_pct": 28.937703554847204,
+      "exact_pct": 12.022728847619707,
+      "within_1d_pct": 33.26172822396231,
+      "within_2d_pct": 51.83978934238791,
+      "mae_in_olist_late_orders": 10.51211631663974
+    },
+    "lightgbm_cluster_correction": {
+      "n": 14431,
+      "mae": 3.0471900769177465,
+      "bias": 0.22964451527960641,
+      "too_early_pct": 33.615134086341904,
+      "exact_pct": 12.881990160072068,
+      "within_1d_pct": 36.3869447716721,
+      "within_2d_pct": 55.02737163051764,
+      "mae_in_olist_late_orders": 11.0
+    }
+  },
+  "test_error_ranking_ap": {
+    "original_prediction": 0.5708544106437531,
+    "distance_bands": 0.6636631912026176,
+    "physical_kmeans": 0.6350517406303227,
+    "physical_gmm": 0.6307659700533315,
+    "fulfillment_kmeans": 0.616926252180279
+  },
+  "test_error_profiles": {
+    "physical_kmeans": [
+      {
+        "group": 0,
+        "n": 6609,
+        "train_n": 27950,
+        "validation_early_risk": 0.5131040974413466,
+        "test_high_error_rate": 0.64593735814798,
+        "test_mae": 3.99046754425783,
+        "median_inputs": {
+          "product_weight_g": 350.0,
+          "product_volume_cm3": 3360.0,
+          "seller_distance_max_km": 544.5378551268158
+        }
+      },
+      {
+        "group": 1,
+        "n": 3107,
+        "train_n": 10274,
+        "validation_early_risk": 0.29588950365494127,
+        "test_high_error_rate": 0.30318635339555844,
+        "test_mae": 2.254264563887995,
+        "median_inputs": {
+          "product_weight_g": 400.0,
+          "product_volume_cm3": 4275.0,
+          "seller_distance_max_km": 28.939211928354922
+        }
+      },
+      {
+        "group": 2,
+        "n": 4715,
+        "train_n": 25939,
+        "validation_early_risk": 0.5347259228149854,
+        "test_high_error_rate": 0.6419936373276777,
+        "test_mae": 3.9240721102863203,
+        "median_inputs": {
+          "product_weight_g": 2600.0,
+          "product_volume_cm3": 23400.0,
+          "seller_distance_max_km": 460.2669809294157
+        }
+      }
+    ],
+    "physical_gmm": [
+      {
+        "group": 0,
+        "n": 6721,
+        "train_n": 28379,
+        "validation_early_risk": 0.5075251840023053,
+        "test_high_error_rate": 0.639488171403065,
+        "test_mae": 3.9445023062044338,
+        "median_inputs": {
+          "product_weight_g": 350.0,
+          "product_volume_cm3": 3380.0,
+          "seller_distance_max_km": 532.884548965055
+        }
+      },
+      {
+        "group": 1,
+        "n": 4970,
+        "train_n": 26920,
+        "validation_early_risk": 0.5260821851966528,
+        "test_high_error_rate": 0.635814889336016,
+        "test_mae": 3.90523138832998,
+        "median_inputs": {
+          "product_weight_g": 2565.0,
+          "product_volume_cm3": 23000.0,
+          "seller_distance_max_km": 439.03649470853844
+        }
+      },
+      {
+        "group": 2,
+        "n": 2740,
+        "train_n": 8864,
+        "validation_early_risk": 0.28591802750574563,
+        "test_high_error_rate": 0.2846715328467153,
+        "test_mae": 2.174817518248175,
+        "median_inputs": {
+          "product_weight_g": 350.0,
+          "product_volume_cm3": 3840.0,
+          "seller_distance_max_km": 26.014914508256066
+        }
+      }
+    ],
+    "fulfillment_kmeans": [
+      {
+        "group": 0,
+        "n": 2537,
+        "train_n": 9978,
+        "validation_early_risk": 0.5255295130465284,
+        "test_high_error_rate": 0.6882144264879779,
+        "test_mae": 4.552621206148995,
+        "median_inputs": {
+          "product_weight_g": 950.0,
+          "product_volume_cm3": 9375.0,
+          "seller_distance_max_km": 485.22967798350214,
+          "seller_recent_delivery_mean": 18.213483146067414,
+          "seller_recent_handoff_mean": 4.0
+        }
+      },
+      {
+        "group": 1,
+        "n": 4545,
+        "train_n": 23881,
+        "validation_early_risk": 0.48935445449862813,
+        "test_high_error_rate": 0.6044004400440044,
+        "test_mae": 3.637843784378438,
+        "median_inputs": {
+          "product_weight_g": 2300.0,
+          "product_volume_cm3": 20295.0,
+          "seller_distance_max_km": 424.3678376241444,
+          "seller_recent_delivery_mean": 12.875,
+          "seller_recent_handoff_mean": 2.15234375
+        }
+      },
+      {
+        "group": 2,
+        "n": 7349,
+        "train_n": 30304,
+        "validation_early_risk": 0.4297247343045302,
+        "test_high_error_rate": 0.5095931419240713,
+        "test_mae": 3.237855490542931,
+        "median_inputs": {
+          "product_weight_g": 300.0,
+          "product_volume_cm3": 2944.0,
+          "seller_distance_max_km": 354.6578506062134,
+          "seller_recent_delivery_mean": 13.104166666666666,
+          "seller_recent_handoff_mean": 2.1818181818181817
+        }
+      }
+    ]
+  },
+  "paired_mae_gain_95pct": {
+    "classifier_vs_tree": [
+      -0.13524056668375622,
+      -0.026642843278549527
+    ],
+    "cluster_vs_unadjusted": [
+      0.5036569414598365,
+      0.5903883336810513
+    ],
+    "cluster_vs_uniform": [
+      0.10883444211467959,
+      0.1433208143322661
+    ]
+  }
+}

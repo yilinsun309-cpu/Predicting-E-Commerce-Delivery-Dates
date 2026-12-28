@@ -1,0 +1,85 @@
+{
+  "validation_n": 12466,
+  "best_blend": "Best three-model blend",
+  "weights_percent": {
+    "LightGBM": {
+      "lightgbm": 100
+    },
+    "Previous blend": {
+      "lightgbm": 50,
+      "xgboost": 50
+    },
+    "Best two-model blend": {
+      "lightgbm": 89,
+      "mlp": 11
+    },
+    "Best three-model blend": {
+      "lightgbm": 80,
+      "random_forest": 8,
+      "mlp": 12
+    },
+    "catboost": {
+      "catboost": 100
+    },
+    "xgboost": {
+      "xgboost": 100
+    },
+    "random_forest": {
+      "random_forest": 100
+    },
+    "extra_trees": {
+      "extra_trees": 100
+    },
+    "ridge": {
+      "ridge": 100
+    },
+    "hist_gradient_boosting": {
+      "hist_gradient_boosting": 100
+    },
+    "mlp": {
+      "mlp": 100
+    }
+  },
+  "pair_step": 1,
+  "triple_step": 1,
+  "pair_count": 2772,
+  "triple_count": 271656,
+  "single_models": [
+    "lightgbm",
+    "catboost",
+    "xgboost",
+    "random_forest",
+    "extra_trees",
+    "ridge",
+    "hist_gradient_boosting",
+    "mlp"
+  ],
+  "best_two": {
+    "model_count": 2,
+    "weights": {
+      "lightgbm": 89,
+      "mlp": 11
+    },
+    "n": 12466,
+    "mae": 3.768650729985561,
+    "bias": -0.4450505374618964,
+    "too_early_pct": 36.8923471843414,
+    "exact_pct": 9.8748596181614,
+    "within_1d_pct": 29.127226054869244
+  },
+  "best_three": {
+    "model_count": 3,
+    "weights": {
+      "lightgbm": 80,
+      "random_forest": 8,
+      "mlp": 12
+    },
+    "n": 12466,
+    "mae": 3.765602438633082,
+    "bias": -0.40766885929728863,
+    "too_early_pct": 36.52334349430451,
+    "exact_pct": 9.68233595379432,
+    "within_1d_pct": 28.846462377667255
+  },
+  "evaluation": "exploratory reuse of validation and historical test"
+}

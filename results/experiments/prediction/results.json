@@ -1,0 +1,259 @@
+{
+  "validation": {
+    "global_tree": {
+      "n": 12466,
+      "mae": 3.998395636130274
+    },
+    "lightgbm": {
+      "n": 12466,
+      "mae": 3.775549494625381,
+      "bias": -0.4657468313813573,
+      "too_early_pct": 37.10893630675437,
+      "exact_pct": 9.947055992299052,
+      "within_1d_pct": 29.31974971923632,
+      "over_7d_n": 1410,
+      "early_over_7d_n": 1200,
+      "over_7d_pct": 11.310765281565859,
+      "early_over_7d_pct": 9.626183218353923
+    },
+    "random_forest": {
+      "n": 12466,
+      "mae": 3.894432857372052,
+      "bias": -0.014760147601476014,
+      "too_early_pct": 34.052623134927,
+      "exact_pct": 8.085993903417295,
+      "within_1d_pct": 25.381036419059843,
+      "over_7d_n": 1424,
+      "early_over_7d_n": 1110,
+      "over_7d_pct": 11.423070752446655,
+      "early_over_7d_pct": 8.904219476977378
+    },
+    "mlp": {
+      "n": 12466,
+      "mae": 4.071153537622333,
+      "bias": -0.3163003369164126,
+      "too_early_pct": 37.582223648323435,
+      "exact_pct": 8.767848548050699,
+      "within_1d_pct": 26.873094817904704,
+      "over_7d_n": 1739,
+      "early_over_7d_n": 1264,
+      "over_7d_pct": 13.94994384726456,
+      "early_over_7d_pct": 10.139579656666132
+    },
+    "ensemble_80_8_12": {
+      "n": 12466,
+      "mae": 3.765602438633082,
+      "bias": -0.40766885929728863,
+      "too_early_pct": 36.52334349430451,
+      "exact_pct": 9.68233595379432,
+      "within_1d_pct": 28.846462377667255,
+      "over_7d_n": 1404,
+      "early_over_7d_n": 1195,
+      "over_7d_pct": 11.26263436547409,
+      "early_over_7d_pct": 9.586074121610782
+    }
+  },
+  "test": {
+    "global_tree": {
+      "n": 14431,
+      "mae": 3.7224031598641814,
+      "bias": 1.5494421730995773,
+      "too_early_pct": 20.982606887949554,
+      "exact_pct": 9.659760238375718,
+      "within_1d_pct": 27.558727738895435,
+      "over_7d_n": 1201,
+      "early_over_7d_n": 576,
+      "over_7d_pct": 8.322361582703902,
+      "early_over_7d_pct": 3.9914073868754762
+    },
+    "olist_original": {
+      "n": 14431,
+      "mae": 11.327974499341694,
+      "bias": 10.806874090499619,
+      "too_early_pct": 4.289377035548473,
+      "exact_pct": 2.3283209756773613,
+      "within_1d_pct": 6.465248423532673,
+      "over_7d_n": 9087,
+      "early_over_7d_n": 131,
+      "over_7d_pct": 62.96860924398864,
+      "early_over_7d_pct": 0.9077679994456379
+    },
+    "lightgbm": {
+      "n": 14431,
+      "mae": 3.5780611184256115,
+      "bias": 1.6796479800429631,
+      "too_early_pct": 20.5599057584367,
+      "exact_pct": 8.758921765643407,
+      "within_1d_pct": 26.72025500658305,
+      "over_7d_n": 1142,
+      "early_over_7d_n": 475,
+      "over_7d_pct": 7.913519506617698,
+      "early_over_7d_pct": 3.291525188829603
+    },
+    "random_forest": {
+      "n": 14431,
+      "mae": 3.801191878594692,
+      "bias": 2.0444182662324164,
+      "too_early_pct": 18.280091469752616,
+      "exact_pct": 7.033469614025361,
+      "within_1d_pct": 22.30614649019472,
+      "over_7d_n": 1268,
+      "early_over_7d_n": 452,
+      "over_7d_pct": 8.786639872496709,
+      "early_over_7d_pct": 3.132146074423117
+    },
+    "mlp": {
+      "n": 14431,
+      "mae": 3.678262074700298,
+      "bias": 1.2428106160349248,
+      "too_early_pct": 25.812487007137413,
+      "exact_pct": 9.24398863557619,
+      "within_1d_pct": 27.7943316471485,
+      "over_7d_n": 1395,
+      "early_over_7d_n": 615,
+      "over_7d_pct": 9.666689765089044,
+      "early_over_7d_pct": 4.26165892869517
+    },
+    "ensemble_80_8_12": {
+      "n": 14431,
+      "mae": 3.565657265608759,
+      "bias": 1.6574041992931883,
+      "too_early_pct": 20.52525812487007,
+      "exact_pct": 8.668837918370176,
+      "within_1d_pct": 26.3252719839235,
+      "over_7d_n": 1102,
+      "early_over_7d_n": 475,
+      "over_7d_pct": 7.636338438084679,
+      "early_over_7d_pct": 3.291525188829603
+    }
+  },
+  "logistics_profiles": {
+    "light_long": {
+      "global_tree": {
+        "n": 6609,
+        "mae": 4.117415645332123,
+        "bias": 1.990921470721743,
+        "too_early_pct": 19.185958541382963,
+        "exact_pct": 8.09502193977909,
+        "within_1d_pct": 22.787108488424877,
+        "over_7d_n": 665,
+        "early_over_7d_n": 273,
+        "over_7d_pct": 10.062036616734755,
+        "early_over_7d_pct": 4.1307308216069
+      },
+      "lightgbm": {
+        "n": 6609,
+        "mae": 3.9615675593887123,
+        "bias": 2.1025873808443034,
+        "too_early_pct": 18.7774247238614,
+        "exact_pct": 6.597064608866697,
+        "within_1d_pct": 21.001664397034347,
+        "over_7d_n": 618,
+        "early_over_7d_n": 228,
+        "over_7d_pct": 9.35088515660463,
+        "early_over_7d_pct": 3.4498411257376307
+      },
+      "ensemble_80_8_12": {
+        "n": 6609,
+        "mae": 3.94522620668785,
+        "bias": 2.0859434105008323,
+        "too_early_pct": 18.580723256165836,
+        "exact_pct": 6.58193372673627,
+        "within_1d_pct": 20.850355575730063,
+        "over_7d_n": 589,
+        "early_over_7d_n": 228,
+        "over_7d_pct": 8.912089574822213,
+        "early_over_7d_pct": 3.4498411257376307
+      }
+    },
+    "light_short": {
+      "global_tree": {
+        "n": 3107,
+        "mae": 2.4290312198261987,
+        "bias": 0.19858384293530737,
+        "too_early_pct": 26.392018023817187,
+        "exact_pct": 15.094946894110073,
+        "within_1d_pct": 43.1927904731252,
+        "over_7d_n": 107,
+        "early_over_7d_n": 107,
+        "over_7d_pct": 3.4438364982298038,
+        "early_over_7d_pct": 3.4438364982298038
+      },
+      "lightgbm": {
+        "n": 3107,
+        "mae": 2.2384937238493725,
+        "bias": 0.0067589314451239136,
+        "too_early_pct": 28.838107499195363,
+        "exact_pct": 15.899581589958158,
+        "within_1d_pct": 46.25040231734792,
+        "over_7d_n": 104,
+        "early_over_7d_n": 104,
+        "over_7d_pct": 3.3472803347280333,
+        "early_over_7d_pct": 3.3472803347280333
+      },
+      "ensemble_80_8_12": {
+        "n": 3107,
+        "mae": 2.2484711940778888,
+        "bias": 0.004505954296749276,
+        "too_early_pct": 28.966849050531057,
+        "exact_pct": 15.288059221113615,
+        "within_1d_pct": 45.34921145799807,
+        "over_7d_n": 102,
+        "early_over_7d_n": 102,
+        "over_7d_pct": 3.2829095590601867,
+        "early_over_7d_pct": 3.2829095590601867
+      }
+    },
+    "bulky": {
+      "global_tree": {
+        "n": 4715,
+        "mae": 4.020996818663839,
+        "bias": 1.8207847295864263,
+        "too_early_pct": 19.936373276776244,
+        "exact_pct": 8.271474019088016,
+        "within_1d_pct": 23.944856839872745,
+        "over_7d_n": 429,
+        "early_over_7d_n": 196,
+        "over_7d_pct": 9.09862142099682,
+        "early_over_7d_pct": 4.15694591728526
+      },
+      "lightgbm": {
+        "n": 4715,
+        "mae": 3.92322375397667,
+        "bias": 2.189183457051962,
+        "too_early_pct": 17.6033934252386,
+        "exact_pct": 7.0837751855779425,
+        "within_1d_pct": 21.866383881230117,
+        "over_7d_n": 420,
+        "early_over_7d_n": 143,
+        "over_7d_pct": 8.907741251325557,
+        "early_over_7d_pct": 3.0328738069989396
+      },
+      "ensemble_80_8_12": {
+        "n": 4715,
+        "mae": 3.901590668080594,
+        "bias": 2.145917285259809,
+        "too_early_pct": 17.688229056203607,
+        "exact_pct": 7.232237539766702,
+        "within_1d_pct": 21.463414634146343,
+        "over_7d_n": 411,
+        "early_over_7d_n": 145,
+        "over_7d_pct": 8.716861081654296,
+        "early_over_7d_pct": 3.0752916224814424
+      }
+    }
+  },
+  "paired_vs_lightgbm": {
+    "mae_gain_days": 0.01240385281685261,
+    "date_bootstrap_95": [
+      0.0028663699851039504,
+      0.02189456110764801
+    ],
+    "improved": 1555,
+    "worsened": 1358,
+    "same_absolute_error": 11518,
+    "large_errors_removed": 91,
+    "large_errors_introduced": 51
+  },
+  "scope": "historical backtest on delivered orders, previously examined in exploratory runs"
+}

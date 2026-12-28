@@ -1,0 +1,13 @@
+{
+  "cohorts_disjoint": true,
+  "outcomes_mature_at_split_boundaries": true,
+  "identical_test_orders": true,
+  "outcomes_and_platform_estimate_excluded_from_model_inputs": true,
+  "weighted_profile_mae_checked": true,
+  "association_algorithms_agree": true,
+  "ensemble_weights": {
+    "lightgbm": 80,
+    "random_forest": 8,
+    "mlp": 12
+  }
+}

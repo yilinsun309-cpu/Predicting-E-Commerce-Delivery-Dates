@@ -1,0 +1,22 @@
+{
+  "decision_tree": {
+    "family": "decision_tree",
+    "validation_mae": 4.083025830258302,
+    "max_depth": 12,
+    "min_samples_leaf": 100
+  },
+  "random_forest": {
+    "family": "random_forest",
+    "validation_mae": 3.9925397080057756,
+    "n_estimators": 90,
+    "max_depth": 16,
+    "min_samples_leaf": 8,
+    "max_features": 0.6
+  },
+  "categorical_nb": {
+    "family": "categorical_nb",
+    "validation_mae": 4.585352157869405,
+    "quantile_bins": 5,
+    "alpha": 1.0
+  }
+}

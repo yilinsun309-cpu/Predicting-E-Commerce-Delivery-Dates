@@ -1,0 +1,70 @@
+{
+  "paired": [
+    {
+      "baseline": "Global tree (selected)",
+      "challenger": "Cluster-specific trees",
+      "mae_gain_days": -0.2449587693160557,
+      "purchase_date_bootstrap_95": [
+        -0.2906480033191106,
+        -0.19611823090277974
+      ],
+      "improved": 4166,
+      "worsened": 5435,
+      "equal": 4830,
+      "moves_to_within_7d": 329,
+      "moves_outside_7d": 540
+    },
+    {
+      "baseline": "LightGBM",
+      "challenger": "Three-model ensemble",
+      "mae_gain_days": 0.01240385281685261,
+      "purchase_date_bootstrap_95": [
+        0.0028663699851039504,
+        0.02189456110764801
+      ],
+      "improved": 1555,
+      "worsened": 1358,
+      "equal": 11518,
+      "moves_to_within_7d": 91,
+      "moves_outside_7d": 51
+    },
+    {
+      "baseline": "Global tree (selected)",
+      "challenger": "Three-model ensemble",
+      "mae_gain_days": 0.15674589425542235,
+      "purchase_date_bootstrap_95": [
+        0.11619452466946814,
+        0.19863991229274353
+      ],
+      "improved": 5745,
+      "worsened": 4902,
+      "equal": 3784,
+      "moves_to_within_7d": 503,
+      "moves_outside_7d": 404
+    },
+    {
+      "baseline": "LightGBM",
+      "challenger": "Two-model blend",
+      "mae_gain_days": 0.015799320906382093,
+      "purchase_date_bootstrap_95": [
+        0.00932977429803477,
+        0.021936009536868792
+      ],
+      "improved": 1333,
+      "worsened": 1092,
+      "equal": 12006,
+      "moves_to_within_7d": 76,
+      "moves_outside_7d": 48
+    }
+  ],
+  "original_late_group": {
+    "n": 619,
+    "mae": {
+      "Olist recorded estimate": 6.074313408723748,
+      "Global tree (selected)": 9.809369951534734,
+      "Cluster-specific trees": 9.407108239095315,
+      "LightGBM": 9.65751211631664,
+      "Three-model ensemble": 9.668820678513733
+    }
+  }
+}

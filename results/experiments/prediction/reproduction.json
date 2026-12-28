@@ -1,0 +1,32 @@
+{
+  "weights_percent": {
+    "lightgbm": 80,
+    "random_forest": 8,
+    "mlp": 12
+  },
+  "train_n": 64163,
+  "mlp_iterations": 100,
+  "scope": "three independently refitted models on the original training cohort",
+  "reproduction": {
+    "validation": {
+      "component_raw_max_abs_diff": {
+        "lightgbm": 0.0,
+        "random_forest": 2.4868995751603507e-14,
+        "mlp": 0.0
+      },
+      "blend_forecasts_matching": 12466,
+      "n": 12466,
+      "original_blend_mae": 3.765602438633082
+    },
+    "test": {
+      "component_raw_max_abs_diff": {
+        "lightgbm": 0.0,
+        "random_forest": 2.1316282072803006e-14,
+        "mlp": 0.0
+      },
+      "blend_forecasts_matching": 14431,
+      "n": 14431,
+      "original_blend_mae": 3.565657265608759
+    }
+  }
+}

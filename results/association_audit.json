@@ -1,0 +1,55 @@
+{
+  "training_orders": 64163,
+  "validation_orders": 12466,
+  "training_prevalence": 0.053753720991848886,
+  "validation_prevalence": 0.03304989571634847,
+  "itemsets": 2851,
+  "rules": 71,
+  "validation_retained": 3,
+  "minimum_support": 0.002,
+  "minimum_lift": 1.2,
+  "minimum_confidence": 0.06450446519021866,
+  "minimum_antecedent_count": 100,
+  "maximum_itemset_length": 4,
+  "bins": {
+    "Freight": [
+      15.1,
+      19.35
+    ],
+    "Volume": [
+      4096.0,
+      15000.0
+    ]
+  },
+  "category_vocabulary": {
+    "Category": [
+      "auto",
+      "baby",
+      "bed_bath_table",
+      "computers_accessories",
+      "consoles_games",
+      "cool_stuff",
+      "electronics",
+      "fashion_bags_accessories",
+      "furniture_decor",
+      "garden_tools",
+      "health_beauty",
+      "housewares",
+      "luggage_accessories",
+      "office_furniture",
+      "perfumery",
+      "pet_shop",
+      "sports_leisure",
+      "stationery",
+      "telephony",
+      "toys",
+      "watches_gifts"
+    ],
+    "Payment": [
+      "boleto",
+      "credit_card",
+      "debit_card",
+      "voucher"
+    ]
+  }
+}

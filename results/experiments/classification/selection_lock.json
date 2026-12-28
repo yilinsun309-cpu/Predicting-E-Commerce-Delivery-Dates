@@ -1,0 +1,247 @@
+{
+  "train_n": 64163,
+  "validation_n": 12466,
+  "calibration_n": 4502,
+  "later_validation_n": 5179,
+  "unused_early_outcomes_n": 2785,
+  "history_frozen_at": "2018-04-16 02:05:10",
+  "training_order_ids_sha256": "5cfca335502d112e79c66ac7572755226378034e857609001971cfbe09ca47f5",
+  "last_exact_class_day": 60,
+  "classification_grid": [
+    {
+      "family": "decision_tree",
+      "validation_mae": 4.126744745708327,
+      "max_depth": 8,
+      "min_samples_leaf": 40
+    },
+    {
+      "family": "decision_tree",
+      "validation_mae": 4.100112305470881,
+      "max_depth": 12,
+      "min_samples_leaf": 40
+    },
+    {
+      "family": "decision_tree",
+      "validation_mae": 4.083025830258302,
+      "max_depth": 12,
+      "min_samples_leaf": 100
+    },
+    {
+      "family": "decision_tree",
+      "validation_mae": 4.130354564415209,
+      "max_depth": 16,
+      "min_samples_leaf": 40
+    },
+    {
+      "family": "decision_tree",
+      "validation_mae": 4.094015722765923,
+      "max_depth": 16,
+      "min_samples_leaf": 100
+    },
+    {
+      "family": "decision_tree",
+      "validation_mae": 4.194609337397722,
+      "max_depth": 20,
+      "min_samples_leaf": 25
+    },
+    {
+      "family": "random_forest",
+      "validation_mae": 3.9925397080057756,
+      "n_estimators": 90,
+      "max_depth": 16,
+      "min_samples_leaf": 8,
+      "max_features": 0.6
+    },
+    {
+      "family": "random_forest",
+      "validation_mae": 3.9930210171666936,
+      "n_estimators": 90,
+      "max_depth": 24,
+      "min_samples_leaf": 8,
+      "max_features": 0.6
+    },
+    {
+      "family": "random_forest",
+      "validation_mae": 4.013717311086154,
+      "n_estimators": 90,
+      "max_depth": 24,
+      "min_samples_leaf": 20,
+      "max_features": 0.8
+    },
+    {
+      "family": "categorical_nb",
+      "validation_mae": 4.6524947858174235,
+      "quantile_bins": 5,
+      "alpha": 0.1
+    },
+    {
+      "family": "categorical_nb",
+      "validation_mae": 4.620327290229424,
+      "quantile_bins": 5,
+      "alpha": 0.5
+    },
+    {
+      "family": "categorical_nb",
+      "validation_mae": 4.585352157869405,
+      "quantile_bins": 5,
+      "alpha": 1.0
+    },
+    {
+      "family": "categorical_nb",
+      "validation_mae": 4.777956040429969,
+      "quantile_bins": 10,
+      "alpha": 0.1
+    },
+    {
+      "family": "categorical_nb",
+      "validation_mae": 4.688432536499278,
+      "quantile_bins": 10,
+      "alpha": 0.5
+    },
+    {
+      "family": "categorical_nb",
+      "validation_mae": 4.6036419059842775,
+      "quantile_bins": 10,
+      "alpha": 1.0
+    }
+  ],
+  "classification_family_choices": {
+    "decision_tree": {
+      "family": "decision_tree",
+      "validation_mae": 4.083025830258302,
+      "max_depth": 12,
+      "min_samples_leaf": 100
+    },
+    "random_forest": {
+      "family": "random_forest",
+      "validation_mae": 3.9925397080057756,
+      "n_estimators": 90,
+      "max_depth": 16,
+      "min_samples_leaf": 8,
+      "max_features": 0.6
+    },
+    "categorical_nb": {
+      "family": "categorical_nb",
+      "validation_mae": 4.585352157869405,
+      "quantile_bins": 5,
+      "alpha": 1.0
+    }
+  },
+  "classification_selected": "random_forest",
+  "profiles": {
+    "physical_kmeans": {
+      "columns": [
+        "product_weight_g",
+        "product_volume_cm3",
+        "seller_distance_max_km"
+      ],
+      "train_sizes": [
+        27950,
+        10274,
+        25939
+      ],
+      "train_silhouette_sample": 0.37848132633091974
+    },
+    "physical_gmm": {
+      "columns": [
+        "product_weight_g",
+        "product_volume_cm3",
+        "seller_distance_max_km"
+      ],
+      "train_sizes": [
+        28379,
+        26920,
+        8864
+      ],
+      "train_silhouette_sample": 0.37865689381572204
+    },
+    "fulfillment_kmeans": {
+      "columns": [
+        "product_weight_g",
+        "product_volume_cm3",
+        "seller_distance_max_km",
+        "seller_recent_delivery_mean",
+        "seller_recent_handoff_mean"
+      ],
+      "train_sizes": [
+        9978,
+        23881,
+        30304
+      ],
+      "train_silhouette_sample": 0.22946054979137576
+    }
+  },
+  "lightgbm_parameters": {
+    "num_leaves": 15,
+    "min_child_samples": 40,
+    "n_estimators": 250
+  },
+  "cluster_calibration_candidates": {
+    "original_prediction": {
+      "validation_mae": 3.6640278045954817
+    },
+    "uniform_correction": {
+      "validation_mae": 3.626375748213941,
+      "correction": -1.0
+    },
+    "physical_kmeans_shrink0": {
+      "validation_mae": 3.765977988028577,
+      "corrections": [
+        -2,
+        -1,
+        -2
+      ]
+    },
+    "physical_kmeans_shrink200": {
+      "validation_mae": 3.765977988028577,
+      "corrections": [
+        -2,
+        -1,
+        -2
+      ]
+    },
+    "physical_gmm_shrink0": {
+      "validation_mae": 3.7665572504344467,
+      "corrections": [
+        -2,
+        -2,
+        -1
+      ]
+    },
+    "physical_gmm_shrink200": {
+      "validation_mae": 3.7665572504344467,
+      "corrections": [
+        -2,
+        -2,
+        -1
+      ]
+    },
+    "fulfillment_kmeans_shrink0": {
+      "validation_mae": 3.7151959837806525,
+      "corrections": [
+        -2,
+        -2,
+        -1
+      ]
+    },
+    "fulfillment_kmeans_shrink200": {
+      "validation_mae": 3.7151959837806525,
+      "corrections": [
+        -2,
+        -2,
+        -1
+      ]
+    }
+  },
+  "cluster_calibration_selected": "uniform_correction",
+  "best_cluster_adjustment": "fulfillment_kmeans_shrink0",
+  "risk_profile_validation_ap": {
+    "original_prediction": 0.5450859239235374,
+    "distance_bands": 0.6222038703681121,
+    "physical_kmeans": 0.6053039345854034,
+    "physical_gmm": 0.5981789985221435,
+    "fulfillment_kmeans": 0.5812303215175441
+  },
+  "selected_error_profile": "physical_kmeans",
+  "severe_error_cutoff_days": 3
+}

@@ -1,0 +1,20 @@
+{
+  "comparison_model": "hist_gradient_boosting",
+  "selection": "reference is the single model with lowest observed historical MAE",
+  "comparisons": {
+    "Best two-model blend": {
+      "mae_gain_days": 0.006097983507726422,
+      "date_bootstrap_95": [
+        -0.005876045528694995,
+        0.01834725634327967
+      ]
+    },
+    "Best three-model blend": {
+      "mae_gain_days": 0.002702515418196937,
+      "date_bootstrap_95": [
+        -0.010569057959984406,
+        0.016572017612607418
+      ]
+    }
+  }
+}

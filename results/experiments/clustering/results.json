@@ -1,0 +1,149 @@
+{
+  "test_n": 14431,
+  "test_late_n": 619,
+  "test_start": "2018-06-21 11:49:41",
+  "test_end": "2018-08-29 15:00:37",
+  "methods": {
+    "olist_original": {
+      "n": 14431,
+      "mae": 11.327974499341694,
+      "bias": 10.806874090499619,
+      "too_early_pct": 4.289377035548473,
+      "exact_pct": 2.3283209756773613,
+      "within_1d_pct": 6.465248423532673,
+      "mae_original_late_group": 6.074313408723748
+    },
+    "pooled": {
+      "n": 14431,
+      "mae": 3.916291317303028,
+      "bias": 1.9681241771187028,
+      "too_early_pct": 19.118564202065,
+      "exact_pct": 9.81220982606888,
+      "within_1d_pct": 27.12909708266925,
+      "mae_original_late_group": 9.652665589660742
+    },
+    "pooled_plus_cluster": {
+      "n": 14431,
+      "mae": 3.9163606125701613,
+      "bias": 1.9680548818515695,
+      "too_early_pct": 19.125493728778327,
+      "exact_pct": 9.805280299355553,
+      "within_1d_pct": 27.12909708266925,
+      "mae_original_late_group": 9.652665589660742
+    },
+    "pooled_selected_features": {
+      "n": 14431,
+      "mae": 3.7224031598641814,
+      "bias": 1.5494421730995773,
+      "too_early_pct": 20.982606887949554,
+      "exact_pct": 9.659760238375718,
+      "within_1d_pct": 27.558727738895435,
+      "mae_original_late_group": 9.809369951534734
+    },
+    "cluster_local_same_feature_set": {
+      "n": 14431,
+      "mae": 4.203866675906036,
+      "bias": 2.4189591850876586,
+      "too_early_pct": 17.55249116485344,
+      "exact_pct": 8.925230406763218,
+      "within_1d_pct": 24.11475296237267,
+      "mae_original_late_group": 9.130856219709209
+    },
+    "cluster_local_select_features": {
+      "n": 14431,
+      "mae": 3.967361929180237,
+      "bias": 1.9887048714572795,
+      "too_early_pct": 19.215577576051558,
+      "exact_pct": 9.313283902709445,
+      "within_1d_pct": 25.583812625597673,
+      "mae_original_late_group": 9.407108239095315
+    },
+    "distance_local_select_features": {
+      "n": 14431,
+      "mae": 3.8753378144272745,
+      "bias": 1.8347307878871872,
+      "too_early_pct": 20.26886563647703,
+      "exact_pct": 10.075531841175248,
+      "within_1d_pct": 26.99050654840274,
+      "mae_original_late_group": 9.65751211631664
+    }
+  },
+  "physical_profiles": [
+    {
+      "id": 0,
+      "n": 6609,
+      "median_features": {
+        "product_weight_g": 350.0,
+        "product_volume_cm3": 3360.0,
+        "seller_distance_max_km": 544.5378551268158
+      },
+      "mae": {
+        "olist_original": 13.001513088213043,
+        "pooled": 4.376910273868966,
+        "pooled_plus_cluster": 4.376910273868966,
+        "pooled_selected_features": 4.117415645332123,
+        "cluster_local_same_feature_set": 4.706460886669693,
+        "cluster_local_select_features": 4.413527008624603,
+        "distance_local_select_features": 4.32546527462551
+      }
+    },
+    {
+      "id": 1,
+      "n": 3107,
+      "median_features": {
+        "product_weight_g": 400.0,
+        "product_volume_cm3": 4275.0,
+        "seller_distance_max_km": 28.939211928354922
+      },
+      "mae": {
+        "olist_original": 6.363051174766656,
+        "pooled": 2.421950434502736,
+        "pooled_plus_cluster": 2.421950434502736,
+        "pooled_selected_features": 2.4290312198261987,
+        "cluster_local_same_feature_set": 2.404248471194078,
+        "cluster_local_select_features": 2.404248471194078,
+        "distance_local_select_features": 2.4396523978113938
+      }
+    },
+    {
+      "id": 2,
+      "n": 4715,
+      "median_features": {
+        "product_weight_g": 2600.0,
+        "product_volume_cm3": 23400.0,
+        "seller_distance_max_km": 460.2669809294157
+      },
+      "mae": {
+        "olist_original": 12.253870625662778,
+        "pooled": 4.255355249204666,
+        "pooled_plus_cluster": 4.255567338282079,
+        "pooled_selected_features": 4.020996818663839,
+        "cluster_local_same_feature_set": 4.68525980911983,
+        "cluster_local_select_features": 4.372004241781548,
+        "distance_local_select_features": 4.190455991516437
+      }
+    }
+  ],
+  "paired_mae_gain_95pct_vs_pooled": {
+    "pooled_plus_cluster": [
+      -0.00021521228328169308,
+      0.0
+    ],
+    "pooled_selected_features": [
+      0.15028463130059336,
+      0.24002590114473085
+    ],
+    "cluster_local_same_feature_set": [
+      -0.3589314880126883,
+      -0.21474017585634644
+    ],
+    "cluster_local_select_features": [
+      -0.10582180327142122,
+      0.00870976499023687
+    ],
+    "distance_local_select_features": [
+      -0.009562056863847259,
+      0.09318793161509427
+    ]
+  }
+}

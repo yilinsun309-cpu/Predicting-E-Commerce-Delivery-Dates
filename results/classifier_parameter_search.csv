@@ -1,0 +1,16 @@
+family,validation_mae,max_depth,min_samples_leaf,n_estimators,max_features,quantile_bins,alpha
+decision_tree,4.126744745708327,8.0,40.0,,,,
+decision_tree,4.100112305470881,12.0,40.0,,,,
+decision_tree,4.083025830258302,12.0,100.0,,,,
+decision_tree,4.130354564415209,16.0,40.0,,,,
+decision_tree,4.094015722765923,16.0,100.0,,,,
+decision_tree,4.194609337397722,20.0,25.0,,,,
+random_forest,3.9925397080057756,16.0,8.0,90.0,0.6,,
+random_forest,3.9930210171666936,24.0,8.0,90.0,0.6,,
+random_forest,4.013717311086154,24.0,20.0,90.0,0.8,,
+categorical_nb,4.6524947858174235,,,,,5.0,0.1
+categorical_nb,4.620327290229424,,,,,5.0,0.5
+categorical_nb,4.585352157869405,,,,,5.0,1.0
+categorical_nb,4.777956040429969,,,,,10.0,0.1
+categorical_nb,4.688432536499278,,,,,10.0,0.5
+categorical_nb,4.6036419059842775,,,,,10.0,1.0

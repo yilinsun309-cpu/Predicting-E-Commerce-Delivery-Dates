@@ -1,0 +1,74 @@
+{
+  "chronological_cohort_orders": {
+    "train": 64163,
+    "validation": 12466,
+    "test": 14431
+  },
+  "immature_outcomes_removed": 5143,
+  "successfully_executed_notebook_code_cells": 21,
+  "presentation_mae_checks_days": {
+    "Olist recorded estimate": 11.33,
+    "Training median": 4.84,
+    "State-pair median": 4.38,
+    "Decision tree (28 inputs)": 3.92,
+    "Categorical naive Bayes": 4.98,
+    "Global tree (selected)": 3.72,
+    "Cluster-specific trees": 3.97,
+    "LightGBM": 3.5781,
+    "Three-model ensemble": 3.5657
+  },
+  "test_orders_by_cluster": {
+    "Light, nearby": 3107,
+    "Light, far": 6609,
+    "Heavy, bulky": 4715
+  },
+  "cluster_weighted_mae": 3.967361929180237,
+  "association_recount": {
+    "itemsets": 2851,
+    "rules": 71,
+    "validation_retained": 3
+  },
+  "identical_forecasts_to_presentation_backtest": {
+    "LightGBM": 14431,
+    "Random forest regressor": 14431,
+    "MLP": 14431,
+    "Three-model ensemble": 14431
+  },
+  "original_powerpoint_files_hash_verified": 3,
+  "removed_untracked_generated_bytecode": 8,
+  "presentation_scope": "View link to the complete team deck plus supplied local slide copies.",
+  "source_csvs": 9,
+  "report_pages": 6,
+  "report_tables": 6,
+  "report_figures": 5,
+  "appendix_d_geometry": {
+    "training_sample_orders": 3000,
+    "figures": [
+      "Fig. 5"
+    ],
+    "profile_sample_counts": {
+      "Light, far": 1330,
+      "Heavy, bulky": 1156,
+      "Light, nearby": 514
+    }
+  },
+  "selected_tree_figure_nodes": 7,
+  "kmeans_pilot_table": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "rubric_check": {
+    "research_scope": "One checkout-time delivery-date question",
+    "compulsory_preprocessing": "Original CSV to chronological cohorts with maturity checks",
+    "core_techniques": "Classification and K-means profiling",
+    "advanced_method": "Validation-selected LightGBM, random-forest and MLP ensemble",
+    "baselines": "Recorded platform date, historical medians and classifiers",
+    "evaluation": "Common historical cohort with absolute, signed and tail metrics",
+    "interpretation": "Cluster comparisons, error direction, paired intervals and sensitivity analyses",
+    "limitations_and_future_work": "Independent sections",
+    "team": "Three names, IDs and individual contributions",
+    "submission": "One ZIP containing the PDF, documented source, data, results and presentation materials"
+  }
+}

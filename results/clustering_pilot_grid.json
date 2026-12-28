@@ -1,0 +1,1155 @@
+[
+  {
+    "view": "all_four",
+    "method": "kmeans",
+    "config": {
+      "k": 2
+    },
+    "groups": 2,
+    "group_sizes": [
+      1310,
+      1090
+    ],
+    "min_group_share": 0.45416666666666666,
+    "second_largest_share": 0.45416666666666666,
+    "noise_share": 0.0,
+    "silhouette": 0.3186215730733922,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "kmeans",
+    "config": {
+      "k": 3
+    },
+    "groups": 3,
+    "group_sizes": [
+      214,
+      1005,
+      1181
+    ],
+    "min_group_share": 0.08916666666666667,
+    "second_largest_share": 0.41875,
+    "noise_share": 0.0,
+    "silhouette": 0.3466569911839445,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "kmeans",
+    "config": {
+      "k": 4
+    },
+    "groups": 4,
+    "group_sizes": [
+      357,
+      868,
+      206,
+      969
+    ],
+    "min_group_share": 0.08583333333333333,
+    "second_largest_share": 0.3616666666666667,
+    "noise_share": 0.0,
+    "silhouette": 0.3584116949077261,
+    "eligible": true,
+    "stability_ari": 0.9788555349241896,
+    "probe_profiles": [
+      {
+        "group_id": 0,
+        "n": 357,
+        "single_item_pct": 97.19887955182072,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 400.0,
+          "product_volume_cm3": 4224.0,
+          "seller_distance_max_km": 35.52652417225214
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 868,
+        "single_item_pct": 100.0,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 2500.0,
+          "product_volume_cm3": 23625.0,
+          "seller_distance_max_km": 469.2228762442393
+        }
+      },
+      {
+        "group_id": 2,
+        "n": 206,
+        "single_item_pct": 0.0,
+        "medians": {
+          "item_count": 2.0,
+          "product_weight_g": 1859.5,
+          "product_volume_cm3": 17774.0,
+          "seller_distance_max_km": 489.0291980743958
+        }
+      },
+      {
+        "group_id": 3,
+        "n": 969,
+        "single_item_pct": 99.79360165118679,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 350.0,
+          "product_volume_cm3": 3366.0,
+          "seller_distance_max_km": 549.864817316588
+        }
+      }
+    ]
+  },
+  {
+    "view": "all_four",
+    "method": "kmeans",
+    "config": {
+      "k": 5
+    },
+    "groups": 5,
+    "group_sizes": [
+      204,
+      768,
+      362,
+      340,
+      726
+    ],
+    "min_group_share": 0.085,
+    "second_largest_share": 0.3025,
+    "noise_share": 0.0,
+    "silhouette": 0.31350767243496525,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "ward",
+    "config": {
+      "k": 2
+    },
+    "groups": 2,
+    "group_sizes": [
+      2182,
+      218
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.09083333333333334,
+    "noise_share": 0.0,
+    "silhouette": 0.42833458586548034,
+    "eligible": true,
+    "stability_ari": 0.030409490510113907,
+    "probe_profiles": [
+      {
+        "group_id": 0,
+        "n": 2182,
+        "single_item_pct": 100.0,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 750.0,
+          "product_volume_cm3": 6768.0,
+          "seller_distance_max_km": 442.19622188322876
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 218,
+        "single_item_pct": 0.0,
+        "medians": {
+          "item_count": 2.0,
+          "product_weight_g": 1669.0,
+          "product_volume_cm3": 15612.0,
+          "seller_distance_max_km": 464.42718342103586
+        }
+      }
+    ]
+  },
+  {
+    "view": "all_four",
+    "method": "ward",
+    "config": {
+      "k": 3
+    },
+    "groups": 3,
+    "group_sizes": [
+      1140,
+      216,
+      1044
+    ],
+    "min_group_share": 0.09,
+    "second_largest_share": 0.435,
+    "noise_share": 0.0,
+    "silhouette": 0.33742220091877206,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "ward",
+    "config": {
+      "k": 4
+    },
+    "groups": 4,
+    "group_sizes": [
+      394,
+      209,
+      961,
+      836
+    ],
+    "min_group_share": 0.08708333333333333,
+    "second_largest_share": 0.34833333333333333,
+    "noise_share": 0.0,
+    "silhouette": 0.35295334126321604,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "ward",
+    "config": {
+      "k": 5
+    },
+    "groups": 5,
+    "group_sizes": [
+      885,
+      208,
+      232,
+      805,
+      270
+    ],
+    "min_group_share": 0.08666666666666667,
+    "second_largest_share": 0.33541666666666664,
+    "noise_share": 0.0,
+    "silhouette": 0.3297803713409488,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 2,
+      "covariance": "diag"
+    },
+    "groups": 2,
+    "group_sizes": [
+      2182,
+      218
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.09083333333333334,
+    "noise_share": 0.0,
+    "silhouette": 0.42833458586548034,
+    "eligible": true,
+    "stability_ari": 1.0,
+    "probe_profiles": [
+      {
+        "group_id": 0,
+        "n": 2182,
+        "single_item_pct": 100.0,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 750.0,
+          "product_volume_cm3": 6768.0,
+          "seller_distance_max_km": 442.19622188322876
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 218,
+        "single_item_pct": 0.0,
+        "medians": {
+          "item_count": 2.0,
+          "product_weight_g": 1669.0,
+          "product_volume_cm3": 15612.0,
+          "seller_distance_max_km": 464.42718342103586
+        }
+      }
+    ]
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 3,
+      "covariance": "diag"
+    },
+    "groups": 3,
+    "group_sizes": [
+      218,
+      1115,
+      1067
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.44458333333333333,
+    "noise_share": 0.0,
+    "silhouette": 0.3450148465083395,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 4,
+      "covariance": "diag"
+    },
+    "groups": 4,
+    "group_sizes": [
+      972,
+      950,
+      260,
+      218
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.3958333333333333,
+    "noise_share": 0.0,
+    "silhouette": 0.34541506424466034,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 5,
+      "covariance": "diag"
+    },
+    "groups": 5,
+    "group_sizes": [
+      974,
+      945,
+      179,
+      263,
+      39
+    ],
+    "min_group_share": 0.01625,
+    "second_largest_share": 0.39375,
+    "noise_share": 0.0,
+    "silhouette": 0.34889869490727565,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 2,
+      "covariance": "full"
+    },
+    "groups": 2,
+    "group_sizes": [
+      2182,
+      218
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.09083333333333334,
+    "noise_share": 0.0,
+    "silhouette": 0.42833458586548034,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 3,
+      "covariance": "full"
+    },
+    "groups": 3,
+    "group_sizes": [
+      218,
+      492,
+      1690
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.205,
+    "noise_share": 0.0,
+    "silhouette": 0.3181491260265841,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 4,
+      "covariance": "full"
+    },
+    "groups": 4,
+    "group_sizes": [
+      373,
+      944,
+      218,
+      865
+    ],
+    "min_group_share": 0.09083333333333334,
+    "second_largest_share": 0.36041666666666666,
+    "noise_share": 0.0,
+    "silhouette": 0.34475635318832965,
+    "eligible": true
+  },
+  {
+    "view": "all_four",
+    "method": "gmm",
+    "config": {
+      "k": 5,
+      "covariance": "full"
+    },
+    "groups": 5,
+    "group_sizes": [
+      832,
+      985,
+      365,
+      39,
+      179
+    ],
+    "min_group_share": 0.01625,
+    "second_largest_share": 0.3466666666666667,
+    "noise_share": 0.0,
+    "silhouette": 0.3454502182265075,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.3382005105860358,
+      "min_samples": 15,
+      "radius_quantile": 0.65
+    },
+    "groups": 5,
+    "group_sizes": [
+      1755,
+      28,
+      7,
+      8,
+      9
+    ],
+    "min_group_share": 0.002916666666666667,
+    "second_largest_share": 0.011666666666666667,
+    "noise_share": 0.24708333333333332,
+    "silhouette": 0.18832366740938558,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.43463311819838796,
+      "min_samples": 15,
+      "radius_quantile": 0.8
+    },
+    "groups": 2,
+    "group_sizes": [
+      2054,
+      65
+    ],
+    "min_group_share": 0.027083333333333334,
+    "second_largest_share": 0.027083333333333334,
+    "noise_share": 0.11708333333333333,
+    "silhouette": 0.3589292880405266,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.5704852119172744,
+      "min_samples": 15,
+      "radius_quantile": 0.9
+    },
+    "groups": 2,
+    "group_sizes": [
+      2157,
+      105
+    ],
+    "min_group_share": 0.04375,
+    "second_largest_share": 0.04375,
+    "noise_share": 0.0575,
+    "silhouette": 0.35491309247397623,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.8027838368616039,
+      "min_samples": 15,
+      "radius_quantile": 0.95
+    },
+    "groups": 3,
+    "group_sizes": [
+      2176,
+      148,
+      14
+    ],
+    "min_group_share": 0.005833333333333334,
+    "second_largest_share": 0.06166666666666667,
+    "noise_share": 0.025833333333333333,
+    "silhouette": 0.3523351952096027,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.44077475496419416,
+      "min_samples": 30,
+      "radius_quantile": 0.65
+    },
+    "groups": 1,
+    "group_sizes": [
+      1856
+    ],
+    "min_group_share": 0.7733333333333333,
+    "second_largest_share": 0.0,
+    "noise_share": 0.22666666666666666,
+    "silhouette": null,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.5556413847515657,
+      "min_samples": 30,
+      "radius_quantile": 0.8
+    },
+    "groups": 2,
+    "group_sizes": [
+      2107,
+      72
+    ],
+    "min_group_share": 0.03,
+    "second_largest_share": 0.03,
+    "noise_share": 0.09208333333333334,
+    "silhouette": 0.3501386565062867,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.7267265686909419,
+      "min_samples": 30,
+      "radius_quantile": 0.9
+    },
+    "groups": 2,
+    "group_sizes": [
+      2162,
+      116
+    ],
+    "min_group_share": 0.04833333333333333,
+    "second_largest_share": 0.04833333333333333,
+    "noise_share": 0.050833333333333335,
+    "silhouette": 0.35640663078219004,
+    "eligible": false
+  },
+  {
+    "view": "all_four",
+    "method": "dbscan",
+    "config": {
+      "eps": 1.0338054703332458,
+      "min_samples": 30,
+      "radius_quantile": 0.95
+    },
+    "groups": 2,
+    "group_sizes": [
+      2179,
+      156
+    ],
+    "min_group_share": 0.065,
+    "second_largest_share": 0.065,
+    "noise_share": 0.027083333333333334,
+    "silhouette": 0.36735952754229423,
+    "eligible": true,
+    "stability_ari": 0.9988319052232436,
+    "probe_profiles": [
+      {
+        "group_id": -1,
+        "n": 65,
+        "single_item_pct": 4.615384615384616,
+        "medians": {
+          "item_count": 3.0,
+          "product_weight_g": 2300.0,
+          "product_volume_cm3": 25920.0,
+          "seller_distance_max_km": 198.2722988251786
+        }
+      },
+      {
+        "group_id": 0,
+        "n": 2179,
+        "single_item_pct": 100.0,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 750.0,
+          "product_volume_cm3": 6760.0,
+          "seller_distance_max_km": 442.35214586131224
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 156,
+        "single_item_pct": 0.0,
+        "medians": {
+          "item_count": 2.0,
+          "product_weight_g": 1500.0,
+          "product_volume_cm3": 13080.0,
+          "seller_distance_max_km": 519.0427338877773
+        }
+      }
+    ]
+  },
+  {
+    "view": "without_item_count",
+    "method": "kmeans",
+    "config": {
+      "k": 2
+    },
+    "groups": 2,
+    "group_sizes": [
+      1097,
+      1303
+    ],
+    "min_group_share": 0.45708333333333334,
+    "second_largest_share": 0.45708333333333334,
+    "noise_share": 0.0,
+    "silhouette": 0.3563435399556324,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "kmeans",
+    "config": {
+      "k": 3
+    },
+    "groups": 3,
+    "group_sizes": [
+      973,
+      1044,
+      383
+    ],
+    "min_group_share": 0.15958333333333333,
+    "second_largest_share": 0.40541666666666665,
+    "noise_share": 0.0,
+    "silhouette": 0.36828237645324285,
+    "eligible": true,
+    "stability_ari": 0.9845439577397315,
+    "probe_profiles": [
+      {
+        "group_id": 0,
+        "n": 973,
+        "single_item_pct": 86.53648509763617,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 2600.0,
+          "product_volume_cm3": 24000.0,
+          "seller_distance_max_km": 474.78971294423786
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 1044,
+        "single_item_pct": 94.92337164750958,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 378.0,
+          "product_volume_cm3": 3472.0,
+          "seller_distance_max_km": 549.6948394776188
+        }
+      },
+      {
+        "group_id": 2,
+        "n": 383,
+        "single_item_pct": 91.12271540469973,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 400.0,
+          "product_volume_cm3": 4500.0,
+          "seller_distance_max_km": 35.90083020509191
+        }
+      }
+    ]
+  },
+  {
+    "view": "without_item_count",
+    "method": "kmeans",
+    "config": {
+      "k": 4
+    },
+    "groups": 4,
+    "group_sizes": [
+      859,
+      366,
+      772,
+      403
+    ],
+    "min_group_share": 0.1525,
+    "second_largest_share": 0.32166666666666666,
+    "noise_share": 0.0,
+    "silhouette": 0.3239204533869474,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "kmeans",
+    "config": {
+      "k": 5
+    },
+    "groups": 5,
+    "group_sizes": [
+      823,
+      214,
+      746,
+      336,
+      281
+    ],
+    "min_group_share": 0.08916666666666667,
+    "second_largest_share": 0.31083333333333335,
+    "noise_share": 0.0,
+    "silhouette": 0.32457542672506634,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "ward",
+    "config": {
+      "k": 2
+    },
+    "groups": 2,
+    "group_sizes": [
+      1327,
+      1073
+    ],
+    "min_group_share": 0.44708333333333333,
+    "second_largest_share": 0.44708333333333333,
+    "noise_share": 0.0,
+    "silhouette": 0.35165028711534985,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "ward",
+    "config": {
+      "k": 3
+    },
+    "groups": 3,
+    "group_sizes": [
+      418,
+      1013,
+      969
+    ],
+    "min_group_share": 0.17416666666666666,
+    "second_largest_share": 0.40375,
+    "noise_share": 0.0,
+    "silhouette": 0.36594400776709657,
+    "eligible": true,
+    "stability_ari": 0.8289709203061882,
+    "probe_profiles": [
+      {
+        "group_id": 0,
+        "n": 418,
+        "single_item_pct": 90.9090909090909,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 500.0,
+          "product_volume_cm3": 5228.0,
+          "seller_distance_max_km": 36.520308485835365
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 1013,
+        "single_item_pct": 86.96939782823297,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 2350.0,
+          "product_volume_cm3": 21801.0,
+          "seller_distance_max_km": 486.3718039952348
+        }
+      },
+      {
+        "group_id": 2,
+        "n": 969,
+        "single_item_pct": 95.04643962848297,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 350.0,
+          "product_volume_cm3": 3240.0,
+          "seller_distance_max_km": 553.0974009171058
+        }
+      }
+    ]
+  },
+  {
+    "view": "without_item_count",
+    "method": "ward",
+    "config": {
+      "k": 4
+    },
+    "groups": 4,
+    "group_sizes": [
+      941,
+      290,
+      939,
+      230
+    ],
+    "min_group_share": 0.09583333333333334,
+    "second_largest_share": 0.39125,
+    "noise_share": 0.0,
+    "silhouette": 0.34135285636702767,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "ward",
+    "config": {
+      "k": 5
+    },
+    "groups": 5,
+    "group_sizes": [
+      869,
+      290,
+      768,
+      206,
+      267
+    ],
+    "min_group_share": 0.08583333333333333,
+    "second_largest_share": 0.32,
+    "noise_share": 0.0,
+    "silhouette": 0.3272104722475063,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 2,
+      "covariance": "diag"
+    },
+    "groups": 2,
+    "group_sizes": [
+      1135,
+      1265
+    ],
+    "min_group_share": 0.47291666666666665,
+    "second_largest_share": 0.47291666666666665,
+    "noise_share": 0.0,
+    "silhouette": 0.35431866210226787,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 3,
+      "covariance": "diag"
+    },
+    "groups": 3,
+    "group_sizes": [
+      1014,
+      1057,
+      329
+    ],
+    "min_group_share": 0.13708333333333333,
+    "second_largest_share": 0.4225,
+    "noise_share": 0.0,
+    "silhouette": 0.3676864819686543,
+    "eligible": true,
+    "stability_ari": 0.6658620950893204,
+    "probe_profiles": [
+      {
+        "group_id": 0,
+        "n": 1014,
+        "single_item_pct": 86.29191321499013,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 2541.5,
+          "product_volume_cm3": 23660.0,
+          "seller_distance_max_km": 467.09424384270085
+        }
+      },
+      {
+        "group_id": 1,
+        "n": 1057,
+        "single_item_pct": 95.08041627246925,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 390.0,
+          "product_volume_cm3": 3510.0,
+          "seller_distance_max_km": 543.5638870003575
+        }
+      },
+      {
+        "group_id": 2,
+        "n": 329,
+        "single_item_pct": 91.7933130699088,
+        "medians": {
+          "item_count": 1.0,
+          "product_weight_g": 350.0,
+          "product_volume_cm3": 4096.0,
+          "seller_distance_max_km": 29.51688125855924
+        }
+      }
+    ]
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 4,
+      "covariance": "diag"
+    },
+    "groups": 4,
+    "group_sizes": [
+      336,
+      913,
+      360,
+      791
+    ],
+    "min_group_share": 0.14,
+    "second_largest_share": 0.32958333333333334,
+    "noise_share": 0.0,
+    "silhouette": 0.3262438162406742,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 5,
+      "covariance": "diag"
+    },
+    "groups": 5,
+    "group_sizes": [
+      584,
+      306,
+      332,
+      793,
+      385
+    ],
+    "min_group_share": 0.1275,
+    "second_largest_share": 0.24333333333333335,
+    "noise_share": 0.0,
+    "silhouette": 0.256989055126124,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 2,
+      "covariance": "full"
+    },
+    "groups": 2,
+    "group_sizes": [
+      1849,
+      551
+    ],
+    "min_group_share": 0.22958333333333333,
+    "second_largest_share": 0.22958333333333333,
+    "noise_share": 0.0,
+    "silhouette": 0.3153363940144871,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 3,
+      "covariance": "full"
+    },
+    "groups": 3,
+    "group_sizes": [
+      909,
+      425,
+      1066
+    ],
+    "min_group_share": 0.17708333333333334,
+    "second_largest_share": 0.37875,
+    "noise_share": 0.0,
+    "silhouette": 0.3489039233658856,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 4,
+      "covariance": "full"
+    },
+    "groups": 4,
+    "group_sizes": [
+      382,
+      877,
+      306,
+      835
+    ],
+    "min_group_share": 0.1275,
+    "second_largest_share": 0.34791666666666665,
+    "noise_share": 0.0,
+    "silhouette": 0.32228179527069023,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "gmm",
+    "config": {
+      "k": 5,
+      "covariance": "full"
+    },
+    "groups": 5,
+    "group_sizes": [
+      672,
+      311,
+      376,
+      712,
+      329
+    ],
+    "min_group_share": 0.12958333333333333,
+    "second_largest_share": 0.28,
+    "noise_share": 0.0,
+    "silhouette": 0.25287681665398337,
+    "eligible": true
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.30338623638961393,
+      "min_samples": 15,
+      "radius_quantile": 0.65
+    },
+    "groups": 3,
+    "group_sizes": [
+      1807,
+      6,
+      15
+    ],
+    "min_group_share": 0.0025,
+    "second_largest_share": 0.00625,
+    "noise_share": 0.23833333333333334,
+    "silhouette": 0.1762672530791233,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.37416280153342485,
+      "min_samples": 15,
+      "radius_quantile": 0.8
+    },
+    "groups": 3,
+    "group_sizes": [
+      2125,
+      8,
+      10
+    ],
+    "min_group_share": 0.0033333333333333335,
+    "second_largest_share": 0.004166666666666667,
+    "noise_share": 0.10708333333333334,
+    "silhouette": -0.03161805036144788,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.4593540197659518,
+      "min_samples": 15,
+      "radius_quantile": 0.9
+    },
+    "groups": 1,
+    "group_sizes": [
+      2309
+    ],
+    "min_group_share": 0.9620833333333333,
+    "second_largest_share": 0.0,
+    "noise_share": 0.03791666666666667,
+    "silhouette": null,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.545212653577021,
+      "min_samples": 15,
+      "radius_quantile": 0.95
+    },
+    "groups": 1,
+    "group_sizes": [
+      2369
+    ],
+    "min_group_share": 0.9870833333333333,
+    "second_largest_share": 0.0,
+    "noise_share": 0.012916666666666667,
+    "silhouette": null,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.39279778436277446,
+      "min_samples": 30,
+      "radius_quantile": 0.65
+    },
+    "groups": 2,
+    "group_sizes": [
+      1876,
+      16
+    ],
+    "min_group_share": 0.006666666666666667,
+    "second_largest_share": 0.006666666666666667,
+    "noise_share": 0.21166666666666667,
+    "silhouette": 0.26901187710528346,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.48119169735571254,
+      "min_samples": 30,
+      "radius_quantile": 0.8
+    },
+    "groups": 1,
+    "group_sizes": [
+      2199
+    ],
+    "min_group_share": 0.91625,
+    "second_largest_share": 0.0,
+    "noise_share": 0.08375,
+    "silhouette": null,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.5826896069037443,
+      "min_samples": 30,
+      "radius_quantile": 0.9
+    },
+    "groups": 1,
+    "group_sizes": [
+      2341
+    ],
+    "min_group_share": 0.9754166666666667,
+    "second_largest_share": 0.0,
+    "noise_share": 0.024583333333333332,
+    "silhouette": null,
+    "eligible": false
+  },
+  {
+    "view": "without_item_count",
+    "method": "dbscan",
+    "config": {
+      "eps": 0.6976876885509501,
+      "min_samples": 30,
+      "radius_quantile": 0.95
+    },
+    "groups": 1,
+    "group_sizes": [
+      2380
+    ],
+    "min_group_share": 0.9916666666666667,
+    "second_largest_share": 0.0,
+    "noise_share": 0.008333333333333333,
+    "silhouette": null,
+    "eligible": false
+  }
+]
